@@ -1,0 +1,345 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#eef2ff,#f1f5f9);
+color:#1e293b;
+}
+
+/* HEADER */
+
+.main-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:white;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#2563eb;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#334155;
+font-weight:500;
+}
+
+nav a:hover{
+color:#2563eb;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+color:#64748b;
+}
+
+/* GRID */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* TOOL CARDS */
+
+.tool{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.tool:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 30px rgba(0,0,0,0.1);
+}
+
+.tool h2{
+font-size:18px;
+margin-bottom:10px;
+}
+
+/* INPUTS */
+
+input,textarea,select{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+border:1px solid #e2e8f0;
+}
+
+/* BUTTON */
+
+button{
+margin-top:10px;
+padding:10px;
+border:none;
+border-radius:8px;
+background:#2563eb;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* TODO */
+
+#taskList li{
+background:#f1f5f9;
+padding:8px;
+margin-top:6px;
+border-radius:6px;
+display:flex;
+justify-content:space-between;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:30px;
+color:#64748b;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.dark .tool{
+background:#1e293b;
+}
+
+.dark input,
+.dark textarea{
+background:#334155;
+color:white;
+border:none;
+}
+
+/* DASHBOARD LAYOUT */
+
+.app{
+display:flex;
+min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+background:#1e293b;
+color:white;
+padding:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.sidebar .logo{
+text-align:center;
+font-size:22px;
+}
+
+.sidebar input{
+padding:8px;
+border-radius:6px;
+border:none;
+}
+
+.sidebar button{
+background:#334155;
+border:none;
+color:white;
+padding:10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.sidebar button:hover{
+background:#475569;
+}
+
+/* MAIN */
+
+.main{
+flex:1;
+padding:20px;
+}
+
+/* TOP BAR */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+/* ADS */
+
+.ads{
+background:#facc15;
+padding:15px;
+border-radius:8px;
+text-align:center;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+/* TOOL HOVER EFFECT */
+
+.tool{
+transition:0.3s;
+}
+
+.tool:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* IMAGE PREVIEW */
+
+#preview{
+max-width:100%;
+margin-top:10px;
+display:none;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.dark .tool{
+background:#1e293b;
+}
+
+.dark input,
+.dark textarea{
+background:#334155;
+color:white;
+border:none;
+}
+
+/* AI CHATBOT */
+
+.ai-chatbot{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+width:350px;
+
+height:450px;
+
+background:white;
+
+border-radius:10px;
+
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+
+display:flex;
+
+flex-direction:column;
+
+z-index:999;
+
+}
+
+.ai-header{
+
+background:#2563eb;
+
+color:white;
+
+padding:12px;
+
+font-weight:bold;
+
+}
+
+.ai-messages{
+
+flex:1;
+
+padding:10px;
+
+overflow-y:auto;
+
+font-size:14px;
+
+}
+
+.ai-input{
+
+display:flex;
+
+border-top:1px solid #ddd;
+
+}
+
+.ai-input input{
+
+flex:1;
+
+padding:10px;
+
+border:none;
+
+outline:none;
+
+}
+
+.ai-input button{
+
+padding:10px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
